@@ -1,0 +1,28 @@
+{
+  "level": "beginner",
+  "games": 1000,
+  "old (DL v1, no CSP)": {
+    "win_rate": 0.89,
+    "avg_moves": 19.227,
+    "guesses_per_game": 2.18,
+    "guess_sources": {
+      "dl": 1180
+    },
+    "seconds": 20
+  },
+  "new (CSP + exact + DL v2)": {
+    "win_rate": 0.915,
+    "avg_moves": 19.992,
+    "guesses_per_game": 1.945,
+    "guess_sources": {
+      "exact": 944,
+      "dl": 1
+    },
+    "seconds": 22
+  },
+  "diff": {
+    "mean": 0.025,
+    "ci_low": 0.001274969397763108,
+    "ci_high": 0.048725030602236895
+  }
+}

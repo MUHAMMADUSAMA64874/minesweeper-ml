@@ -1,0 +1,11 @@
+Level: intermediate (16x16, 40 mines), 1000 games
+Testing Random ...
+Testing Rule-based ...
+Testing Hybrid (Logic + DL) ...
+
+       level               agent  games  win_rate  loss_rate  avg_reward  avg_moves  avg_guesses  seconds
+intermediate              Random   1000     0.000      1.000      -1.479      6.020        6.020    3.700
+intermediate          Rule-based   1000     0.691      0.309      19.488     66.788        3.036  257.400
+intermediate Hybrid (Logic + DL)   1000     0.763      0.237      21.226     71.871        3.058  270.300
+
+Saved: results/comparison_intermediate.csv

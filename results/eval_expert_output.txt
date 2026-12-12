@@ -1,0 +1,11 @@
+Level: expert (16x30, 99 mines), 1000 games
+Testing Random ...
+Testing Rule-based ...
+Testing Hybrid (Logic + DL) ...
+
+ level               agent  games  win_rate  loss_rate  avg_reward  avg_moves  avg_guesses  seconds
+expert              Random   1000     0.000      1.000      -1.608      5.606        5.606    6.400
+expert          Rule-based   1000     0.196      0.804      28.316    100.744        5.665  809.500
+expert Hybrid (Logic + DL)   1000     0.265      0.735      33.912    119.030        5.892  900.900
+
+Saved: results/comparison_expert.csv

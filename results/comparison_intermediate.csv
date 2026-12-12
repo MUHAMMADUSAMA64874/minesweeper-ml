@@ -1,0 +1,5 @@
+level,agent,games,win_rate,loss_rate,avg_reward,avg_moves,avg_guesses,seconds
+intermediate,Random,1000,0.0,1.0,-1.4793999999999998,6.02,6.02,3.7
+intermediate,Rule-based,1000,0.691,0.30900000000000005,19.487800000000025,66.788,3.036,257.4
+intermediate,Hybrid v1 (Logic + DL),1000,0.763,0.237,21.225700000000028,71.871,3.058,270.3
+intermediate,Hybrid v2 (Logic + CSP + DL),1000,0.777,0.22299999999999998,22.186400000000035,74.266,2.61,231.5

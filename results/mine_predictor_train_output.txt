@@ -1,0 +1,13 @@
+Data bana rahe hain (20,000 games)...
+  5,000 games khele, 88,295 boards jama hue
+  10,000 games khele, 176,361 boards jama hue
+  15,000 games khele, 264,115 boards jama hue
+  20,000 games khele, 352,808 boards jama hue
+Data tayyar: 352,808 boards, 244 sec
+Epoch 1/6 | train loss: 0.3042 | validation loss: 0.2477 | 540 sec
+Epoch 2/6 | train loss: 0.2402 | validation loss: 0.2351 | 854 sec
+Epoch 3/6 | train loss: 0.2331 | validation loss: 0.2314 | 1185 sec
+Epoch 4/6 | train loss: 0.2297 | validation loss: 0.2303 | 1504 sec
+Epoch 5/6 | train loss: 0.2280 | validation loss: 0.2277 | 1796 sec
+Epoch 6/6 | train loss: 0.2265 | validation loss: 0.2262 | 2083 sec
+Model saved: models/mine_predictor.pt

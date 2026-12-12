@@ -1,0 +1,38 @@
+PPO (MLP) training shuru: 1,000,000 steps
+  games:    5000 | steps:     25480 | win rate (last 5000):   0.0% | avg reward:  -0.89
+  games:   10000 | steps:     50704 | win rate (last 5000):   0.0% | avg reward:  -0.73
+  games:   15000 | steps:     75632 | win rate (last 5000):   0.0% | avg reward:  -0.43
+  games:   20000 | steps:    100592 | win rate (last 5000):   0.0% | avg reward:  -0.19
+  games:   25000 | steps:    126552 | win rate (last 5000):   0.0% | avg reward:  -0.05
+  games:   30000 | steps:    153328 | win rate (last 5000):   0.0% | avg reward:   0.05
+  games:   35000 | steps:    180288 | win rate (last 5000):   0.0% | avg reward:   0.11
+  games:   40000 | steps:    207672 | win rate (last 5000):   0.0% | avg reward:   0.17
+  games:   45000 | steps:    235248 | win rate (last 5000):   0.0% | avg reward:   0.19
+  games:   50000 | steps:    263400 | win rate (last 5000):   0.0% | avg reward:   0.22
+  games:   55000 | steps:    291656 | win rate (last 5000):   0.0% | avg reward:   0.23
+  games:   60000 | steps:    319984 | win rate (last 5000):   0.0% | avg reward:   0.23
+  games:   65000 | steps:    348448 | win rate (last 5000):   0.1% | avg reward:   0.25
+  games:   70000 | steps:    377416 | win rate (last 5000):   0.0% | avg reward:   0.27
+  games:   75000 | steps:    406056 | win rate (last 5000):   0.1% | avg reward:   0.25
+  games:   80000 | steps:    435400 | win rate (last 5000):   0.0% | avg reward:   0.29
+  games:   85000 | steps:    464184 | win rate (last 5000):   0.1% | avg reward:   0.27
+  games:   90000 | steps:    493264 | win rate (last 5000):   0.0% | avg reward:   0.30
+  games:   95000 | steps:    522816 | win rate (last 5000):   0.0% | avg reward:   0.30
+  games:  100000 | steps:    552080 | win rate (last 5000):   0.1% | avg reward:   0.28
+  games:  105000 | steps:    581776 | win rate (last 5000):   0.1% | avg reward:   0.31
+  games:  110000 | steps:    611832 | win rate (last 5000):   0.1% | avg reward:   0.33
+  games:  115000 | steps:    641776 | win rate (last 5000):   0.1% | avg reward:   0.34
+  games:  120000 | steps:    671664 | win rate (last 5000):   0.0% | avg reward:   0.34
+  games:  125000 | steps:    702136 | win rate (last 5000):   0.1% | avg reward:   0.37
+  games:  130000 | steps:    732216 | win rate (last 5000):   0.0% | avg reward:   0.34
+  games:  135000 | steps:    763312 | win rate (last 5000):   0.1% | avg reward:   0.41
+  games:  140000 | steps:    794144 | win rate (last 5000):   0.1% | avg reward:   0.39
+  games:  145000 | steps:    824648 | win rate (last 5000):   0.0% | avg reward:   0.37
+  games:  150000 | steps:    855280 | win rate (last 5000):   0.0% | avg reward:   0.40
+  games:  155000 | steps:    885632 | win rate (last 5000):   0.2% | avg reward:   0.39
+  games:  160000 | steps:    916048 | win rate (last 5000):   0.1% | avg reward:   0.39
+  games:  165000 | steps:    946512 | win rate (last 5000):   0.0% | avg reward:   0.39
+  games:  170000 | steps:    977536 | win rate (last 5000):   0.1% | avg reward:   0.43
+Training log saved: results/ppo_mlp_training_log.csv
+Training khatam: 9.0 minute
+Model saved: models/ppo_mlp.zip

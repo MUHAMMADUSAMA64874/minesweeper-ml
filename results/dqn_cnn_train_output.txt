@@ -1,0 +1,13 @@
+DQN (CNN) training shuru: 1,000,000 steps
+  games:    5000 | steps:     45512 | win rate (last 5000):   0.0% | avg reward:  -2.08
+  games:   10000 | steps:     96232 | win rate (last 5000):   0.0% | avg reward:  -2.19
+  games:   15000 | steps:    155416 | win rate (last 5000):   0.0% | avg reward:  -2.21
+  games:   20000 | steps:    232432 | win rate (last 5000):   0.0% | avg reward:  -2.50
+  games:   25000 | steps:    392288 | win rate (last 5000):   0.2% | avg reward:  -5.77
+  games:   30000 | steps:    563744 | win rate (last 5000):   1.5% | avg reward:  -5.27
+  games:   35000 | steps:    716552 | win rate (last 5000):   7.6% | avg reward:  -3.22
+  games:   40000 | steps:    835176 | win rate (last 5000):  23.3% | avg reward:  -0.38
+  games:   45000 | steps:    929840 | win rate (last 5000):  36.2% | avg reward:   1.75
+Training log saved: results/dqn_cnn_training_log.csv
+Training khatam: 51.6 minute
+Model saved: models/dqn_cnn.zip

@@ -1,0 +1,15 @@
+{
+  "level": "expert",
+  "games": 1000,
+  "old (DL v1, no CSP)": {
+    "win_rate": 0.265
+  },
+  "new (CSP + exact + DL v2)": {
+    "win_rate": 0.389
+  },
+  "diff": {
+    "mean": 0.124,
+    "ci_low": 0.08966188904053887,
+    "ci_high": 0.15833811095946113
+  }
+}

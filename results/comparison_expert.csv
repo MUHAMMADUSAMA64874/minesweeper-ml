@@ -1,0 +1,5 @@
+level,agent,games,win_rate,loss_rate,avg_reward,avg_moves,avg_guesses,seconds
+expert,Random,1000,0.0,1.0,-1.6084,5.606,5.606,6.4
+expert,Rule-based,1000,0.196,0.804,28.315599999999918,100.744,5.665,809.5
+expert,Hybrid v1 (Logic + DL),1000,0.265,0.735,33.912399999999884,119.03,5.892,900.9
+expert,Hybrid v2 (Logic + CSP + DL),1000,0.389,0.611,42.14789999999985,143.717,4.96,936.0

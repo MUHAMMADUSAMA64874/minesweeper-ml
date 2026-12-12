@@ -1,0 +1,7 @@
+Level: intermediate (16x16, 40 mines), 1000 games
+Testing Hybrid v2 (Logic + CSP + DL) ...
+
+       level                        agent  games  win_rate  loss_rate  avg_reward  avg_moves  avg_guesses  seconds
+intermediate Hybrid v2 (Logic + CSP + DL)   1000     0.777      0.223      22.186     74.266        2.610  231.500
+
+Saved: results/comparison_intermediate.csv

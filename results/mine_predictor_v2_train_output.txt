@@ -1,0 +1,10 @@
+Data bana rahe hain...
+  beginner: 8,000 games, 140,764 boards (130 sec)
+  intermediate: 3,000 games, 194,284 boards (841 sec)
+  expert: 600 games, 55,073 boards (1285 sec)
+Warm start: models/mine_predictor.pt
+Shuru mein validation loss: {'beginner': 0.2261, 'intermediate': 0.3301, 'expert': 0.4928}
+Epoch 1/3 | train loss: 0.2955 | validation: beginner 0.2265, intermediate 0.3092, expert 0.4096 | 2277 sec
+Epoch 2/3 | train loss: 0.2934 | validation: beginner 0.2259, intermediate 0.3085, expert 0.4086 | 3114 sec
+Epoch 3/3 | train loss: 0.2925 | validation: beginner 0.2250, intermediate 0.3084, expert 0.4093 | 4027 sec
+Model saved: models/mine_predictor_v2.pt

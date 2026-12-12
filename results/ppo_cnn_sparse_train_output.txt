@@ -1,0 +1,23 @@
+PPO (CNN, sparse rewards) training shuru: 1,000,000 steps
+  games:    5000 | steps:     26216 | win rate (last 5000):   0.1% | avg reward:  -1.00
+  games:   10000 | steps:     55480 | win rate (last 5000):   0.0% | avg reward:  -1.00
+  games:   15000 | steps:     87360 | win rate (last 5000):   0.1% | avg reward:  -1.00
+  games:   20000 | steps:    121632 | win rate (last 5000):   0.1% | avg reward:  -1.00
+  games:   25000 | steps:    158288 | win rate (last 5000):   0.4% | avg reward:  -0.99
+  games:   30000 | steps:    196176 | win rate (last 5000):   0.3% | avg reward:  -0.99
+  games:   35000 | steps:    236680 | win rate (last 5000):   0.7% | avg reward:  -0.99
+  games:   40000 | steps:    277760 | win rate (last 5000):   1.0% | avg reward:  -0.98
+  games:   45000 | steps:    323440 | win rate (last 5000):   3.0% | avg reward:  -0.94
+  games:   50000 | steps:    371608 | win rate (last 5000):   5.4% | avg reward:  -0.89
+  games:   55000 | steps:    423256 | win rate (last 5000):   7.9% | avg reward:  -0.84
+  games:   60000 | steps:    477888 | win rate (last 5000):  13.2% | avg reward:  -0.74
+  games:   65000 | steps:    536752 | win rate (last 5000):  21.7% | avg reward:  -0.57
+  games:   70000 | steps:    599224 | win rate (last 5000):  28.2% | avg reward:  -0.44
+  games:   75000 | steps:    663192 | win rate (last 5000):  33.4% | avg reward:  -0.33
+  games:   80000 | steps:    730048 | win rate (last 5000):  41.0% | avg reward:  -0.18
+  games:   85000 | steps:    798192 | win rate (last 5000):  43.7% | avg reward:  -0.13
+  games:   90000 | steps:    866856 | win rate (last 5000):  44.2% | avg reward:  -0.12
+  games:   95000 | steps:    935960 | win rate (last 5000):  46.1% | avg reward:  -0.08
+Training log saved: results/ppo_cnn_sparse_training_log.csv
+Training khatam: 32.3 minute
+Model saved: models/ppo_cnn_sparse.zip

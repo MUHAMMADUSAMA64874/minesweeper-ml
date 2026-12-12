@@ -1,0 +1,7 @@
+Level: beginner (9x9, 10 mines), 1000 games
+Testing Hybrid v2 (Logic + CSP + DL) ...
+
+   level                        agent  games  win_rate  loss_rate  avg_reward  avg_moves  avg_guesses  seconds
+beginner Hybrid v2 (Logic + CSP + DL)   1000     0.915      0.085       6.269     19.992        1.945   21.200
+
+Saved: results/comparison.csv

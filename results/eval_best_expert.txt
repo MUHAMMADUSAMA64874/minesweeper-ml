@@ -1,0 +1,7 @@
+Level: expert (16x30, 99 mines), 1000 games
+Testing Hybrid v2 (Logic + CSP + DL) ...
+
+ level                        agent  games  win_rate  loss_rate  avg_reward  avg_moves  avg_guesses  seconds
+expert Hybrid v2 (Logic + CSP + DL)   1000     0.389      0.611      42.148    143.717        4.960  936.000
+
+Saved: results/comparison_expert.csv
