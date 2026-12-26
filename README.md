@@ -19,6 +19,24 @@ constraint satisfaction and a supervised CNN.
 
 All agents were tested on boards they never saw during training. Test seeds start at 1,000,000 and training uses seeds from 0. Hybrid v2 was tuned on separate validation seeds (from 500,000), so the test boards were used only for the final numbers.
 
+### Check the saved benchmarks
+
+Run `python verify_results.py` from the project root with Python 3.12+. The command
+uses only the standard library and reads the saved results without downloading
+weights, training models or overwriting files.
+
+For each difficulty it checks game counts and win/loss rates, then compares
+the hybrid results against the corresponding `improvement_*.json` summary.
+For example, the [expert CSV](results/comparison_expert.csv) shows **389 wins**
+for Hybrid v2, **196** for the rules-only solver and **265** for Hybrid v1 out
+of 1,000 games. Those gaps are **+19.3** and **+12.4 percentage points**,
+respectively. The [paired summary](results/improvement_expert.json) compares v2
+with v1.
+
+The command exits with status 1 on missing or inconsistent data. It checks
+saved aggregates only. Confirming board seeds and confidence intervals would
+require per-game records. Use `--results PATH` to check another complete set.
+
 ### Beginner (9x9, 10 mines), 1,000 unseen boards
 
 | Agent | Win rate | Avg moves | Notes |
@@ -92,6 +110,7 @@ training/
   callbacks.py     Logs every training game to CSV
 app/app.py         Streamlit dashboard (final agent only)
 evaluate.py        Tests agents on unseen boards and writes results/*.csv
+verify_results.py  Checks the saved comparison CSVs and improvement summaries
 plot_results.py    Builds report graphs in results/*.png
 tests/             Automatic tests (pytest)
 models/            Final model (mine_predictor.pt); older models in models/archive/
@@ -100,19 +119,27 @@ results/           CSV results, training logs, graphs
 
 ## How to run
 
+**Before evaluating**, keep a copy of the published CSVs if you want to compare
+them later. A full run replaces the comparison file with the agents currently
+available. In particular, a fresh run can drop the historical Hybrid v1 row.
+Use a separate checkout for experiments to keep the published files intact.
+
 ```powershell
 # Evaluate the final agent only (updates its row in results/comparison*.csv)
 python evaluate.py --level beginner --best-only
 python evaluate.py --level intermediate --best-only
 python evaluate.py --level expert --best-only
 
-# Compare every agent on beginner boards
+# Compare the currently available agents on beginner boards
 python evaluate.py --level beginner --games 1000
 
 # Build graphs
 python plot_results.py
 
-# Run tests
+# Run just the offline checks (standard library)
+python -m unittest discover -s tests -p test_verify_results.py
+
+# Run all tests
 python -m pytest tests -q
 ```
 
